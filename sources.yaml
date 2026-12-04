@@ -31,8 +31,8 @@ sources:
     title: HackTricks
     repo: https://github.com/HackTricks-wiki/hacktricks
     category: wikis
-    type: local
-    path: /tmp/gt/ht
+    build: mdbook
+    docs_dir: src
   - name: hacktricks-cloud
     title: HackTricks Cloud
     repo: https://github.com/HackTricks-wiki/hacktricks-cloud
